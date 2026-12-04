@@ -325,9 +325,24 @@ TikTok: tiktok.com/@drachimardechi?_t=ZS-8xrLJOu0vxP&amp;_r=1
     <enclosure url="https://github.com/yossefeini20-web/darkei-mordechai-podcast-audio/releases/download/audio-v1/j1QAqXlGEns.mp3" length="4899976" type="audio/mpeg"/>
     <itunes:duration>0:06:48</itunes:duration>
     <itunes:season>4</itunes:season>
-    <podcast:season name="מרן הרב שמואל אליהו שליט"א">4</podcast:season>
+    <podcast:season name="מרן הרב שמואל אליהו שליט&quot;א">4</podcast:season>
     <itunes:episode>1</itunes:episode>
     <podcast:episode>1</podcast:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>מרן הרב שמואל אליהו שליט"א | זום מוצאי שבת פרשת וארא | הרב שמואל אליהו שליט"א | דעת סופרים</title>
+    <itunes:title>מרן הרב שמואל אליהו שליט"א | זום מוצאי שבת פרשת וארא | הרב שמואל אליהו שליט"א | דעת סופרים</itunes:title>
+    <description>השיעור המקורי ביוטיוב: https://youtu.be/QLc_oKhzUBQ</description>
+    <guid isPermaLink="false">youtube:QLc_oKhzUBQ</guid>
+    <pubDate>Sat, 17 Jan 2026 18:47:28 GMT</pubDate>
+    <enclosure url="https://github.com/yossefeini20-web/darkei-mordechai-podcast-audio/releases/download/audio-v1/QLc_oKhzUBQ.mp3" length="23720610" type="audio/mpeg"/>
+    <itunes:duration>0:32:56</itunes:duration>
+    <itunes:season>4</itunes:season>
+    <podcast:season name="מרן הרב שמואל אליהו שליט&quot;א">4</podcast:season>
+    <itunes:episode>2</itunes:episode>
+    <podcast:episode>2</podcast:episode>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
   </item>
@@ -399,7 +414,7 @@ TikTok: tiktok.com/@drachimardechi?_t=ZS-8xrLJOu0vxP&amp;_r=1
     <enclosure url="https://github.com/yossefeini20-web/darkei-mordechai-podcast-audio/releases/download/audio-v1/MywyM2MKXt0.mp3" length="3204117" type="audio/mpeg"/>
     <itunes:duration>0:04:26</itunes:duration>
     <itunes:season>3</itunes:season>
-    <podcast:season name="מרן רבנו מרדכי אליהו זצוק"ל">3</podcast:season>
+    <podcast:season name="מרן רבנו מרדכי אליהו זצוק&quot;ל">3</podcast:season>
     <itunes:episode>1</itunes:episode>
     <podcast:episode>1</podcast:episode>
     <itunes:episodeType>full</itunes:episodeType>
@@ -425,7 +440,7 @@ TikTok: tiktok.com/@drachimardechi?_t=ZS-8xrLJOu0vxP&amp;_r=1
     <enclosure url="https://github.com/yossefeini20-web/darkei-mordechai-podcast-audio/releases/download/audio-v1/btDCcUhEiCU.mp3" length="15556691" type="audio/mpeg"/>
     <itunes:duration>0:21:36</itunes:duration>
     <itunes:season>3</itunes:season>
-    <podcast:season name="מרן רבנו מרדכי אליהו זצוק"ל">3</podcast:season>
+    <podcast:season name="מרן רבנו מרדכי אליהו זצוק&quot;ל">3</podcast:season>
     <itunes:episode>5</itunes:episode>
     <podcast:episode>5</podcast:episode>
     <itunes:episodeType>full</itunes:episodeType>
